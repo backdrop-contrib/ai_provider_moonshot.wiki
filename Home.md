@@ -1,3 +1,5 @@
+## AI Provider Moonshot
+
 Connect Backdrop’s AI features to Moonshot AI’s Kimi models. Use them for writing, code, and work with long documents. Use it for chat or text generation. Reasoning, image analysis, and tool calling depend on the selected model.
 
 ## Set up
